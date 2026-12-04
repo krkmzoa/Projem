@@ -709,7 +709,7 @@
           "id": "sicak-cikolata",
           "name": "Sıcak Çikolata",
           "description": "Sadece Kış Aylarında Mevcut",
-          "price": 230,
+          "price": 250,
           "sizes": [],
           "tags": [],
           "image": "",
@@ -723,7 +723,9 @@
               "name": "Горячий шоколад"
             }
           },
-          "badges": [],
+          "badges": [
+            "recommended"
+          ],
           "diet": [],
           "allergens": [
             "milk",
