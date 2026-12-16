@@ -1052,10 +1052,12 @@
         {
           "id": "sicak-cikolata",
           "name": "Sıcak Çikolata",
-          "description": "Sadece Kış Aylarında Mevcut",
+          "description": "",
           "price": 250,
           "sizes": [],
-          "tags": [],
+          "tags": [
+            "SADECE KIŞ AYLARINDA"
+          ],
           "image": "",
           "available": true,
           "calories": 0,
@@ -1080,7 +1082,7 @@
         {
           "id": "salep",
           "name": "Salep",
-          "description": "Tarçın ile",
+          "description": "",
           "price": 250,
           "sizes": [],
           "tags": [
