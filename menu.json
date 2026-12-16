@@ -397,7 +397,7 @@
             },
             {
               "name": "Büyük",
-              "price": 250
+              "price": 260
             }
           ],
           "tags": [],
@@ -697,7 +697,16 @@
           "name": "Ice Creme Brûlee Latte",
           "description": "",
           "price": 270,
-          "sizes": [],
+          "sizes": [
+            {
+              "name": "Küçük",
+              "price": 270
+            },
+            {
+              "name": "Büyük",
+              "price": 290
+            }
+          ],
           "tags": [],
           "image": "",
           "available": true,
@@ -735,7 +744,7 @@
           "id": "xmxq1a8rhdrp8l",
           "name": "Ice Flavored Latte",
           "description": "Vanilla\nCaramel\nSalted Caramel\nRoasted Almond\nCookie",
-          "price": 275,
+          "price": 265,
           "sizes": [],
           "tags": [],
           "image": "",
@@ -2035,7 +2044,7 @@
         },
         {
           "id": "xmxq1tmceo270u",
-          "name": "Boneo Cookie",
+          "name": "Boeno Cookie",
           "description": "",
           "price": 275,
           "sizes": [],
