@@ -970,6 +970,32 @@
           "allergens": [],
           "pairs": [],
           "calories": 0
+        },
+        {
+          "id": "xmxq5vus71mjpv",
+          "name": "Ice Strawberry Matcha",
+          "description": "",
+          "price": 0,
+          "sizes": [
+            {
+              "name": "Küçük",
+              "price": 280
+            },
+            {
+              "name": "Büyük",
+              "price": 300
+            }
+          ],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
         }
       ],
       "image": "",
