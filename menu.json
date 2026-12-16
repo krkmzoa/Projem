@@ -362,25 +362,32 @@
           "calories": 0
         },
         {
-          "id": "xmwxqkrm4rc2zp",
-          "name": "Cold Brew",
-          "description": "",
-          "price": 230,
-          "sizes": [],
+          "id": "xmwxuyg11nkw7o",
+          "name": "Lotus Latte",
+          "description": "Lotus Kreması - Süt - Espresso",
+          "price": 250,
+          "sizes": [
+            {
+              "name": "Küçük",
+              "price": 250
+            },
+            {
+              "name": "Büyük",
+              "price": 270
+            }
+          ],
           "tags": [],
           "image": "",
           "available": true,
           "badges": [],
-          "diet": [
-            "caffeine"
-          ],
+          "diet": [],
           "allergens": [],
           "pairs": [],
           "calories": 0
         },
         {
-          "id": "xmwxqlbaaqb0vh",
-          "name": "Ice Latte",
+          "id": "bitki-cayi",
+          "name": "Pumpkin Spice Latte",
           "description": "",
           "price": 240,
           "sizes": [
@@ -390,7 +397,167 @@
             },
             {
               "name": "Büyük",
+              "price": 250
+            }
+          ],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "calories": 0,
+          "i18n": {
+            "en": {
+              "name": "Herbal Tea",
+              "description": "Linden, sage, rosehip"
+            },
+            "ru": {
+              "name": "Травяной чай",
+              "description": "Липа, шалфей, шиповник"
+            }
+          },
+          "badges": [],
+          "diet": [],
+          "allergens": [
+            "milk"
+          ],
+          "pairs": []
+        },
+        {
+          "id": "xmxq05q5018g4q",
+          "name": "Flavored Latte",
+          "description": "Vanilla\nToffeenut\nCaramel\nSalted Caramel\nRoasted Almond\nCookie",
+          "price": 0,
+          "sizes": [
+            {
+              "name": "Küçük",
+              "price": 255
+            },
+            {
+              "name": "Büyük",
+              "price": 280
+            }
+          ],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq0dqo09tvrl",
+          "name": "Pistachio Latte",
+          "description": "",
+          "price": 0,
+          "sizes": [
+            {
+              "name": "Küçük",
               "price": 260
+            },
+            {
+              "name": "Büyük",
+              "price": 280
+            }
+          ],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq0eqsfva1gj",
+          "name": "Creme Brûlee Latte",
+          "description": "Vanilya ve Yanık Esmer Şeker",
+          "price": 250,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq0hgj8gemw6",
+          "name": "Raf",
+          "description": "",
+          "price": 230,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        }
+      ],
+      "image": "",
+      "description": "",
+      "i18n": {
+        "en": {
+          "name": "Hot Coffees"
+        },
+        "ru": {
+          "name": "Горячий кофе"
+        }
+      }
+    },
+    {
+      "id": "xmxq0tkjpgy2hb",
+      "name": "SOĞUK KAHVELER ",
+      "icon": "🧋",
+      "hidden": false,
+      "items": [
+        {
+          "id": "xmwxqojqz4ppto",
+          "name": "Ice Caramel Macchiato",
+          "description": "",
+          "price": 260,
+          "sizes": [
+            {
+              "name": "Küçük",
+              "price": 260
+            },
+            {
+              "name": "Büyük",
+              "price": 280
+            }
+          ],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [],
+          "diet": [
+            "caffeine"
+          ],
+          "allergens": [
+            "milk"
+          ],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmwxqnhmzfhuwx",
+          "name": "Ice White Mocha",
+          "description": "",
+          "price": 260,
+          "sizes": [
+            {
+              "name": "Küçük",
+              "price": 260
+            },
+            {
+              "name": "Büyük",
+              "price": 280
             }
           ],
           "tags": [],
@@ -433,18 +600,18 @@
           "calories": 0
         },
         {
-          "id": "xmwxqnhmzfhuwx",
-          "name": "Ice White Mocha",
+          "id": "xmwxqlbaaqb0vh",
+          "name": "Ice Latte",
           "description": "",
-          "price": 260,
+          "price": 240,
           "sizes": [
             {
               "name": "Küçük",
-              "price": 260
+              "price": 240
             },
             {
               "name": "Büyük",
-              "price": 280
+              "price": 260
             }
           ],
           "tags": [],
@@ -461,10 +628,90 @@
           "calories": 0
         },
         {
-          "id": "xmwxqojqz4ppto",
-          "name": "Ice Caramel Macchiato",
+          "id": "xmwxqkrm4rc2zp",
+          "name": "Cold Brew",
           "description": "",
-          "price": 260,
+          "price": 230,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [],
+          "diet": [
+            "caffeine"
+          ],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq11iij4zv8r",
+          "name": "Ice Pistachio Latte",
+          "description": "",
+          "price": 0,
+          "sizes": [
+            {
+              "name": "Küçük",
+              "price": 280
+            },
+            {
+              "name": "Büyük",
+              "price": 300
+            }
+          ],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq14rff30exo",
+          "name": "Ice Lotus Latte",
+          "description": "Lotus Kreması ile",
+          "price": 0,
+          "sizes": [
+            {
+              "name": "Küçük",
+              "price": 270
+            },
+            {
+              "name": "Büyük",
+              "price": 290
+            }
+          ],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq16k3xpwndl",
+          "name": "Ice Creme Brûlee Latte",
+          "description": "",
+          "price": 270,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq18l0yj2a4i",
+          "name": "Ice Pumpkin Spice Latte",
+          "description": "",
+          "price": 0,
           "sizes": [
             {
               "name": "Küçük",
@@ -479,26 +726,107 @@
           "image": "",
           "available": true,
           "badges": [],
-          "diet": [
-            "caffeine"
-          ],
-          "allergens": [
-            "milk"
-          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq1a8rhdrp8l",
+          "name": "Ice Flavored Latte",
+          "description": "Vanilla\nCaramel\nSalted Caramel\nRoasted Almond\nCookie",
+          "price": 275,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [],
+          "diet": [],
+          "allergens": [],
           "pairs": [],
           "calories": 0
         }
-      ],
-      "image": "",
-      "description": "",
-      "i18n": {
-        "en": {
-          "name": "Hot Coffees"
+      ]
+    },
+    {
+      "id": "xmxq27eoqqu2c1",
+      "name": "V60 & FILTER SPECIALITY COFFEE",
+      "icon": "✨",
+      "hidden": false,
+      "items": [
+        {
+          "id": "xmxq2m6wgiseaf",
+          "name": "Abakundawaka",
+          "description": "",
+          "price": 240,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "signature",
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
         },
-        "ru": {
-          "name": "Горячий кофе"
+        {
+          "id": "xmxq2r4k81ihv9",
+          "name": "El Paraiso",
+          "description": "",
+          "price": 300,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended",
+            "signature"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq2rw015gyxh",
+          "name": "La Fany",
+          "description": "",
+          "price": 260,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended",
+            "signature"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq2wmfhzuhb6",
+          "name": "Koke",
+          "description": "",
+          "price": 250,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended",
+            "signature"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
         }
-      }
+      ]
     },
     {
       "id": "soguk-kahveler",
@@ -616,6 +944,32 @@
             "milk"
           ],
           "pairs": []
+        },
+        {
+          "id": "xmxq1mlv533p0o",
+          "name": "Çilekli Matcha",
+          "description": "",
+          "price": 0,
+          "sizes": [
+            {
+              "name": "Küçük",
+              "price": 260
+            },
+            {
+              "name": "Büyük",
+              "price": 280
+            }
+          ],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
         }
       ],
       "image": "",
@@ -660,42 +1014,6 @@
             },
             "ru": {
               "name": "Турецкий чай"
-            }
-          },
-          "badges": [],
-          "diet": [],
-          "allergens": [
-            "milk"
-          ],
-          "pairs": []
-        },
-        {
-          "id": "bitki-cayi",
-          "name": "Pumpkin Spice Latte",
-          "description": "",
-          "price": 240,
-          "sizes": [
-            {
-              "name": "Küçük",
-              "price": 240
-            },
-            {
-              "name": "Büyük",
-              "price": 260
-            }
-          ],
-          "tags": [],
-          "image": "",
-          "available": true,
-          "calories": 0,
-          "i18n": {
-            "en": {
-              "name": "Herbal Tea",
-              "description": "Linden, sage, rosehip"
-            },
-            "ru": {
-              "name": "Травяной чай",
-              "description": "Липа, шалфей, шиповник"
             }
           },
           "badges": [],
@@ -793,7 +1111,9 @@
               "price": 310
             }
           ],
-          "tags": [],
+          "tags": [
+            "SICAK / SOĞUK"
+          ],
           "image": "",
           "available": true,
           "calories": 0,
@@ -831,7 +1151,7 @@
             }
           ],
           "tags": [
-            "El Yapımı Krema"
+            "SICAK / SOĞUK"
           ],
           "image": "",
           "available": true,
@@ -851,35 +1171,6 @@
           "diet": [],
           "allergens": [],
           "pairs": []
-        },
-        {
-          "id": "xmwxuyg11nkw7o",
-          "name": "Lotus Latte",
-          "description": "Lotus Kreması - Süt - Espresso",
-          "price": 300,
-          "sizes": [
-            {
-              "name": "Küçük",
-              "price": 300
-            },
-            {
-              "name": "Büyük",
-              "price": 325
-            }
-          ],
-          "tags": [
-            "El Yapımı Krema"
-          ],
-          "image": "",
-          "available": true,
-          "badges": [
-            "recommended",
-            "signature"
-          ],
-          "diet": [],
-          "allergens": [],
-          "pairs": [],
-          "calories": 0
         },
         {
           "id": "soda",
@@ -934,7 +1225,7 @@
             }
           ],
           "tags": [
-            "El Yapımı Krema"
+            "SICAK / SOĞUK"
           ],
           "image": "",
           "available": true,
@@ -971,7 +1262,7 @@
             }
           ],
           "tags": [
-            "El Yapımı Krema"
+            "SICAK / SOĞUK"
           ],
           "image": "",
           "available": true,
@@ -1000,7 +1291,7 @@
             }
           ],
           "tags": [
-            "El Yapımı Krema"
+            "SICAK / SOĞUK"
           ],
           "image": "",
           "available": true,
@@ -1029,7 +1320,7 @@
             }
           ],
           "tags": [
-            "El Yapımı Krema"
+            "SICAK / SOĞUK"
           ],
           "image": "",
           "available": true,
@@ -1058,7 +1349,7 @@
             }
           ],
           "tags": [
-            "El Yapımı Krema"
+            "SICAK / SOĞUK"
           ],
           "image": "",
           "available": true,
@@ -1087,7 +1378,7 @@
             }
           ],
           "tags": [
-            "El Yapımı Krema"
+            "SICAK / SOĞUK"
           ],
           "image": "",
           "available": true,
@@ -1128,6 +1419,35 @@
           "allergens": [],
           "pairs": [],
           "calories": 0
+        },
+        {
+          "id": "xmxq03ru9h8c0h",
+          "name": "Tokyo Melon",
+          "description": "Kavun - Süt - Matcha - Çilek Kreması",
+          "price": 0,
+          "sizes": [
+            {
+              "name": "Küçük",
+              "price": 300
+            },
+            {
+              "name": "Büyük",
+              "price": 325
+            }
+          ],
+          "tags": [
+            "SICAK / SOĞUK"
+          ],
+          "image": "",
+          "available": true,
+          "badges": [
+            "signature",
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
         }
       ],
       "image": "",
@@ -1151,7 +1471,7 @@
           "id": "brownie",
           "name": "Rooibos Vanilla",
           "description": "Bitki Çayı",
-          "price": 210,
+          "price": 200,
           "sizes": [],
           "tags": [
             "Güney Afrika"
@@ -1180,7 +1500,7 @@
           "id": "cheesecake",
           "name": "Chai Masala",
           "description": "Bitki Çayı",
-          "price": 210,
+          "price": 200,
           "sizes": [],
           "tags": [
             "Hindistan"
@@ -1209,7 +1529,7 @@
           "id": "tiramisu",
           "name": "Yaseminli Yeşil Çay",
           "description": "Bitki Çayı",
-          "price": 210,
+          "price": 200,
           "sizes": [],
           "tags": [
             "Çin"
@@ -1236,7 +1556,7 @@
           "id": "kurabiye",
           "name": "Kavunlu Beyaz Çay",
           "description": "Bitki Çayı",
-          "price": 210,
+          "price": 200,
           "sizes": [],
           "tags": [
             "Çin"
@@ -1263,7 +1583,7 @@
           "id": "xmwxv6hemx56f5",
           "name": "Milk Oolong",
           "description": "Bitki Çayı",
-          "price": 210,
+          "price": 200,
           "sizes": [],
           "tags": [
             "Tayvan"
@@ -1282,7 +1602,7 @@
           "id": "xmwxv7fsr76lcp",
           "name": "Golden Pu-Erh",
           "description": "Bitki Çayı",
-          "price": 210,
+          "price": 200,
           "sizes": [],
           "tags": [
             "Çin"
@@ -1301,7 +1621,7 @@
           "id": "xmwxv9g1oj6hkl",
           "name": "Koi Blend",
           "description": "Bitki Çayı",
-          "price": 210,
+          "price": 200,
           "sizes": [],
           "tags": [
             "Lavanta - Ebegümeci Çiçeği"
@@ -1320,7 +1640,7 @@
           "id": "xmwxvblsarlgej",
           "name": "Berry Love",
           "description": "Meyve Çayı",
-          "price": 210,
+          "price": 200,
           "sizes": [],
           "tags": [
             "Almanya"
@@ -1369,7 +1689,7 @@
     {
       "id": "kahvalti",
       "name": "REFRESHMENTS",
-      "icon": "🧋",
+      "icon": "🍹",
       "hidden": false,
       "items": [
         {
@@ -1668,6 +1988,108 @@
       "icon": "🧁",
       "hidden": false,
       "items": [
+        {
+          "id": "xmxq1qqatl1y49",
+          "name": "Cinnamon Roll",
+          "description": "",
+          "price": 370,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq1tmceo270u",
+          "name": "Boneo Cookie",
+          "description": "",
+          "price": 275,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq1wxzv31ci4",
+          "name": "Fıstıklı Cookie",
+          "description": "",
+          "price": 275,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq1xr9803gyf",
+          "name": "Klasik Cookie",
+          "description": "",
+          "price": 275,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq1sfq5fb5s5",
+          "name": "Bademli Cookie",
+          "description": "",
+          "price": 275,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxq1ylsmfo9fp",
+          "name": "Lotus Cookie",
+          "description": "",
+          "price": 275,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
         {
           "id": "xmwxwg6b08gdqo",
           "name": "Sufle",
