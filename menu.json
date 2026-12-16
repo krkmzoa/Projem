@@ -35,7 +35,7 @@
   "theme": {
     "accent": "#11053b",
     "tvSeconds": 12,
-    "tvColumns": 3,
+    "tvColumns": 2,
     "mode": "custom",
     "tvMode": "same",
     "colors": {
@@ -44,7 +44,7 @@
       "text": "#000000",
       "muted": "#4e7a27"
     },
-    "tvScale": 1.15,
+    "tvScale": 1,
     "tvSlideSeconds": 8,
     "landing": "always",
     "landingMotion": "zoom",
