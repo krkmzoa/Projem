@@ -34,7 +34,7 @@
   },
   "theme": {
     "accent": "#11053b",
-    "tvSeconds": 12,
+    "tvSeconds": 15,
     "tvColumns": 3,
     "mode": "custom",
     "tvMode": "same",
