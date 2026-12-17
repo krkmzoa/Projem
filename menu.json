@@ -33,16 +33,16 @@
     "whatsapp": "05399553723"
   },
   "theme": {
-    "accent": "#11053b",
+    "accent": "#e0a96d",
     "tvSeconds": 15,
     "tvColumns": 3,
     "mode": "custom",
     "tvMode": "same",
     "colors": {
-      "bg": "#ffffff",
-      "surface": "#b1dd8b",
-      "text": "#000000",
-      "muted": "#4e7a27"
+      "bg": "#0f1a2b",
+      "surface": "#18263c",
+      "text": "#eef2f8",
+      "muted": "#9fb0c8"
     },
     "tvScale": 1,
     "tvSlideSeconds": 8,
