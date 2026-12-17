@@ -41,8 +41,8 @@
     "colors": {
       "bg": "#0f1a2b",
       "surface": "#18263c",
-      "text": "#eef2f8",
-      "muted": "#9fb0c8"
+      "text": "#ffffff",
+      "muted": "#93e3fd"
     },
     "tvScale": 1,
     "tvSlideSeconds": 8,
