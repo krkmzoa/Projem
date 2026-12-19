@@ -2151,6 +2151,40 @@
           "calories": 0
         },
         {
+          "id": "xmxubup1u96jpo",
+          "name": "Oreo Magnolya",
+          "description": "",
+          "price": 300,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
+          "id": "xmxubvmgwdp0wp",
+          "name": "Çilekli Magnolya",
+          "description": "",
+          "price": 300,
+          "sizes": [],
+          "tags": [],
+          "image": "",
+          "available": true,
+          "badges": [
+            "recommended"
+          ],
+          "diet": [],
+          "allergens": [],
+          "pairs": [],
+          "calories": 0
+        },
+        {
           "id": "xmwxwhbklv2hy5",
           "name": "Matcha White Chocolate",
           "description": "Beyaz Çikolata - Matcha",
