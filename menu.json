@@ -34,7 +34,7 @@
   },
   "theme": {
     "accent": "#fecb3e",
-    "tvSeconds": 15,
+    "tvSeconds": 13,
     "tvColumns": 3,
     "mode": "custom",
     "tvMode": "same",
@@ -2225,8 +2225,8 @@
   ],
   "tvSlides": [
     {
-      "id": "xmxzzbctsvt669",
-      "image": "images/tv-mxzzbaha.jpg",
+      "id": "xmxzzmqzl3d181",
+      "image": "images/tv-mxzzmp3v.jpg",
       "active": true
     },
     {
@@ -2242,11 +2242,6 @@
     {
       "id": "xmxzzc8x1nz3f9",
       "image": "images/tv-mxzzc6o3.jpg",
-      "active": true
-    },
-    {
-      "id": "xmxzzczv3npuea",
-      "image": "images/tv-mxzzcxng.jpg",
       "active": true
     }
   ]
